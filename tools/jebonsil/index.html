@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>제본실 · 책 제작 계산기</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/pdf-lib.js"></script>
+<script defer src="assets/pdf.worker.js"></script>
+<script defer src="assets/pdf.js"></script>
+<script defer src="assets/maps.js"></script>
+<script defer src="assets/engine.js"></script>
+<script defer src="assets/art.js"></script>
+<script defer src="assets/app.js"></script>
+<script defer src="assets/print.js"></script>
+</head>
+<body>
+<header><div class="frame top">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><g fill="#fa4b27"><path d="M2 6 17 11V34L2 29Z"/><path d="M20 11 34 6V29L20 34Z"/><path d="M6 2 18.5 6.4 31 2V4L18.5 8.5 6 4Z"/></g><path d="M7 14 13 16M7 18 13 20" stroke="white" stroke-width="1.7"/></svg>제본실</div>
+<div class="title"><input id="title" aria-label="프로젝트 이름" maxlength="60" value="나의 소책자"><button data-act="rename" aria-label="이름 편집" data-icon="pen"></button></div>
+<div class="right">
+<span class="saved" id="saved"></span>
+<button class="btn ghost" data-act="help" data-icon="help" aria-label="사용법"><span>사용법</span></button>
+<button class="btn" data-act="project" data-icon="folder" aria-label="프로젝트"><span>프로젝트</span></button>
+<button class="btn ink" data-act="print" data-icon="print" aria-label="작업지 인쇄"><span>작업지 인쇄</span></button></div>
+</div></header>
+<main class="frame">
+<button id="mobile" class="btn" data-act="settings"></button>
+<aside id="aside"><div class="mobileTitle"><b>제작 설정</b><button class="btn" data-act="settings">완료</button></div>
+<div id="fields"></div><div class="mobileBottom"><button class="btn accent" data-act="settings">계산 결과 보기</button></div></aside>
+<section class="result">
+<div id="panel" class="card">
+<div class="tabs" id="tabs"></div>
+<div id="visual"></div>
+<div id="metrics" class="metrics"></div>
+</div>
+<div id="upload" class="card"></div>
+<div id="config"></div>
+<div id="advice"></div>
+<div id="details"></div>
+</section></main>
+<footer class="frame"><span>제본실 &nbsp; / &nbsp; 책 제작 계산기 &nbsp; 1.0</span><button class="link" data-act="help">계산 기준과 사용법</button></footer>
+<input type="file" id="pdfInput" accept=".pdf,application/pdf" hidden>
+<input type="file" id="jsonInput" accept=".json,application/json" hidden>
+<div id="dropMask" hidden>여기에 원고 PDF를 놓으세요</div>
+<div id="snack" role="status" hidden></div>
+<dialog id="modal"></dialog><dialog id="busy"><div class="spin"></div><h3 id="message">처리 중</h3><p>이 창을 열어 두세요.</p></dialog>
+<div id="printPage"></div>
+<script src="../../shared/hub-bar.js" defer data-hub-only></script></body></html>

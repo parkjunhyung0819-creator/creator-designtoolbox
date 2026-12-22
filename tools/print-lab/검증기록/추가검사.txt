@@ -1,0 +1,7 @@
+SAMPLE 1 251130
+IndexedDB write/read/clear
+EXPORT 합성.jpg
+EXPORT 색판.svg
+EXPORT 인쇄_batch.zip
+['effects', 15, 14400]
+PASS

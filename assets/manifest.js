@@ -1319,5 +1319,375 @@ window.TOOLBOX_MANIFEST = [
         "size": 3635
       }
     ]
+  },
+  {
+    "slug": "jebonsil",
+    "name": "제본실",
+    "sub": "오프라인 제본 계산기 · PDF 자동 하리꼬미",
+    "category": "goods",
+    "categoryLabel": "굿즈·인쇄",
+    "accent": "#fa4b27",
+    "accentText": "#ffffff",
+    "downloadName": "제본실_오프라인_제본계산기.zip",
+    "desc": "중철·무선·실제본 등 책 제작 사양과 책등 두께를 계산하고, PDF 원고를 인쇄용 순서대로 자동 배치(하리꼬미)해 첫 장 양면 테스트 및 인쇄 PDF로 저장합니다.",
+    "tags": [
+      "PDF 자동 하리꼬미",
+      "중철·무선·실제본",
+      "책등 두께 계산",
+      "양면 테스트 PDF"
+    ],
+    "note": "",
+    "approxZipMB": 4.3,
+    "totalBytes": 7091813,
+    "files": [
+      {
+        "path": "README_KO.txt",
+        "size": 11845
+      },
+      {
+        "path": "assets/app.js",
+        "size": 33716
+      },
+      {
+        "path": "assets/art.js",
+        "size": 9874
+      },
+      {
+        "path": "assets/engine.js",
+        "size": 11059
+      },
+      {
+        "path": "assets/font.woff2",
+        "size": 2057688
+      },
+      {
+        "path": "assets/maps.js",
+        "size": 2591751
+      },
+      {
+        "path": "assets/pdf-lib.js",
+        "size": 525059
+      },
+      {
+        "path": "assets/pdf.js",
+        "size": 502695
+      },
+      {
+        "path": "assets/pdf.worker.js",
+        "size": 1257691
+      },
+      {
+        "path": "assets/print.js",
+        "size": 20135
+      },
+      {
+        "path": "assets/style.css",
+        "size": 17212
+      },
+      {
+        "path": "index.html",
+        "size": 3127
+      },
+      {
+        "path": "licenses/CMaps.txt",
+        "size": 2080
+      },
+      {
+        "path": "licenses/Foxit.txt",
+        "size": 1553
+      },
+      {
+        "path": "licenses/Liberation.txt",
+        "size": 4414
+      },
+      {
+        "path": "licenses/NOTICE.txt",
+        "size": 539
+      },
+      {
+        "path": "licenses/Pretendard.txt",
+        "size": 4419
+      },
+      {
+        "path": "licenses/pako.txt",
+        "size": 1104
+      },
+      {
+        "path": "licenses/pdf-lib.txt",
+        "size": 1070
+      },
+      {
+        "path": "licenses/pdfjs.txt",
+        "size": 10174
+      },
+      {
+        "path": "licenses/standard-fonts.txt",
+        "size": 1070
+      },
+      {
+        "path": "licenses/tslib.txt",
+        "size": 655
+      },
+      {
+        "path": "licenses/upng.txt",
+        "size": 1065
+      },
+      {
+        "path": "sample_A5_28p.pdf",
+        "size": 21818
+      }
+    ]
+  },
+  {
+    "slug": "print-lab",
+    "name": "프린트마스터",
+    "sub": "인쇄 효과와 분판 / PRINT LAB",
+    "category": "goods",
+    "categoryLabel": "굿즈·인쇄",
+    "accent": "#ff168a",
+    "accentText": "#ffffff",
+    "downloadName": "프린트마스터.zip",
+    "desc": "2색 리소·실크스크린·뉴스프린트·CMYK 등 24종 인쇄 조합으로 망점(LPI)·디더링·별색 분판(1~6색)과 15종 후가공 질감을 실험하고 개별 분판 파일을 출력합니다.",
+    "tags": [
+      "리소·별색 분판",
+      "망점·디더링",
+      "24종 인쇄 조합",
+      "후가공 질감 15종"
+    ],
+    "note": "",
+    "approxZipMB": 3.9,
+    "totalBytes": 6302468,
+    "files": [
+      {
+        "path": "LICENSES.txt",
+        "size": 24036
+      },
+      {
+        "path": "README.md",
+        "size": 8727
+      },
+      {
+        "path": "app.js",
+        "size": 11263
+      },
+      {
+        "path": "art.js",
+        "size": 4771
+      },
+      {
+        "path": "core.js",
+        "size": 16379
+      },
+      {
+        "path": "engine.js",
+        "size": 9006
+      },
+      {
+        "path": "index.html",
+        "size": 1639
+      },
+      {
+        "path": "lib/PretendardVariable.woff2",
+        "size": 2057688
+      },
+      {
+        "path": "lib/cmaps.js",
+        "size": 1557668
+      },
+      {
+        "path": "lib/fflate.js",
+        "size": 34293
+      },
+      {
+        "path": "lib/pdf.js",
+        "size": 525099
+      },
+      {
+        "path": "lib/pdfread.js",
+        "size": 1655728
+      },
+      {
+        "path": "lib/tiff.js",
+        "size": 85596
+      },
+      {
+        "path": "presets.js",
+        "size": 3341
+      },
+      {
+        "path": "sample.js",
+        "size": 70
+      },
+      {
+        "path": "samples/예제_01.zip",
+        "size": 251130
+      },
+      {
+        "path": "style.css",
+        "size": 11510
+      },
+      {
+        "path": "symbol.svg",
+        "size": 184
+      },
+      {
+        "path": "ui.js",
+        "size": 23793
+      },
+      {
+        "path": "검증기록/Chromium.txt",
+        "size": 772
+      },
+      {
+        "path": "검증기록/WebKit.txt",
+        "size": 772
+      },
+      {
+        "path": "검증기록/계산과_구조.txt",
+        "size": 343
+      },
+      {
+        "path": "검증기록/추가검사.txt",
+        "size": 130
+      },
+      {
+        "path": "사용설명서.html",
+        "size": 11979
+      },
+      {
+        "path": "지원범위와_한계.md",
+        "size": 4594
+      },
+      {
+        "path": "테스트결과.md",
+        "size": 1957
+      }
+    ]
+  },
+  {
+    "slug": "version-diff",
+    "name": "틀린내그림찾기",
+    "sub": "작업물 버전 비교 / VERSION DIFF",
+    "category": "convert",
+    "categoryLabel": "변환·검사",
+    "accent": "#ff472d",
+    "accentText": "#ffffff",
+    "downloadName": "틀린내그림찾기.zip",
+    "desc": "수정 전(A)·후(B) 이미지와 PDF 묶음을 슬라이더·히트맵·윤곽선·색차·알파 모드로 비교해 미세한 변경 지점과 누락된 수정 사항을 자동으로 찾아냅니다.",
+    "tags": [
+      "수정 전후 비교",
+      "히트맵·색차 검출",
+      "PDF 다중 페이지 검수",
+      "위치 보정"
+    ],
+    "note": "",
+    "approxZipMB": 3.9,
+    "totalBytes": 6302764,
+    "files": [
+      {
+        "path": "LICENSES.txt",
+        "size": 24036
+      },
+      {
+        "path": "README.md",
+        "size": 8897
+      },
+      {
+        "path": "app.js",
+        "size": 19148
+      },
+      {
+        "path": "art.js",
+        "size": 4771
+      },
+      {
+        "path": "core.js",
+        "size": 16379
+      },
+      {
+        "path": "engine.js",
+        "size": 4298
+      },
+      {
+        "path": "index.html",
+        "size": 1648
+      },
+      {
+        "path": "lib/PretendardVariable.woff2",
+        "size": 2057688
+      },
+      {
+        "path": "lib/cmaps.js",
+        "size": 1557668
+      },
+      {
+        "path": "lib/fflate.js",
+        "size": 34293
+      },
+      {
+        "path": "lib/pdf.js",
+        "size": 525099
+      },
+      {
+        "path": "lib/pdfread.js",
+        "size": 1655728
+      },
+      {
+        "path": "lib/tiff.js",
+        "size": 85596
+      },
+      {
+        "path": "presets.js",
+        "size": 511
+      },
+      {
+        "path": "sample.js",
+        "size": 96
+      },
+      {
+        "path": "samples/예제_01.zip",
+        "size": 250540
+      },
+      {
+        "path": "style.css",
+        "size": 11510
+      },
+      {
+        "path": "symbol.svg",
+        "size": 198
+      },
+      {
+        "path": "ui.js",
+        "size": 23793
+      },
+      {
+        "path": "검증기록/Chromium.txt",
+        "size": 779
+      },
+      {
+        "path": "검증기록/WebKit.txt",
+        "size": 779
+      },
+      {
+        "path": "검증기록/계산과_구조.txt",
+        "size": 271
+      },
+      {
+        "path": "검증기록/추가검사.txt",
+        "size": 122
+      },
+      {
+        "path": "사용설명서.html",
+        "size": 12152
+      },
+      {
+        "path": "지원범위와_한계.md",
+        "size": 4820
+      },
+      {
+        "path": "테스트결과.md",
+        "size": 1944
+      }
+    ]
   }
 ];

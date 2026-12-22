@@ -1,0 +1,7 @@
+SAMPLE 1 250540
+IndexedDB write/read/clear
+EXPORT 변경.csv
+EXPORT 변경.json
+EXPORT 영역.zip
+['modes', 12, True]
+PASS

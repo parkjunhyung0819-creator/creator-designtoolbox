@@ -25,6 +25,7 @@
   - https://www.npmjs.com/package/@fontsource-variable/noto-sans-kr/v/5.3.2
 - **Pretendard Variable** — **OFL-1.1** (Copyright (c) 2021, Kil Hyung-jin)
   - https://github.com/orioncactus/pretendard
+- **Liberation Fonts** — **OFL-1.1** (`tools/jebonsil/licenses/Liberation.txt`)
 
 ## 3. Permissive 오픈소스 라이브러리 (MIT / Apache-2.0 / ISC / BSL / Zlib)
 
@@ -48,6 +49,7 @@
 | `papaparse` | 5.7.2 | MIT | https://www.npmjs.com/package/papaparse/v/5.7.2 |
 | `pdf-lib` (+ `@pdf-lib/standard-fonts`, `@pdf-lib/upng`) | 1.17.1 | MIT | https://www.npmjs.com/package/pdf-lib/v/1.17.1 |
 | `pdfjs-dist` (+ `cmaps`) | 3.11.174 | Apache-2.0 | https://www.npmjs.com/package/pdfjs-dist/v/3.11.174 |
+| `Mozilla PDF.js` (+ Adobe CMaps, PDFium/Foxit fonts) | 5.6.205 | Apache-2.0 / BSD-3-Clause | `tools/jebonsil/licenses/NOTICE.txt` |
 | `three` (Three.js) | bundled | MIT | https://github.com/mrdoob/three.js |
 | `tslib` | bundled | 0BSD | https://github.com/microsoft/tslib |
 | `@noble/hashes` | bundled | MIT | https://github.com/paulmillr/noble-hashes |
