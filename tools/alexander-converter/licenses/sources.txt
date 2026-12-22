@@ -1,0 +1,24 @@
+@ffmpeg/core 0.12.10 · GPL-2.0-or-later · https://www.npmjs.com/package/@ffmpeg/core/v/0.12.10
+@fontsource-variable/noto-sans-kr 5.3.2 · OFL-1.1 · https://www.npmjs.com/package/@fontsource-variable/noto-sans-kr/v/5.3.2
+@jsquash/avif 2.1.1 · Apache-2.0 · https://www.npmjs.com/package/@jsquash/avif/v/2.1.1
+@tesseract.js-data/eng 1.0.0 · MIT · https://www.npmjs.com/package/@tesseract.js-data/eng/v/1.0.0
+@tesseract.js-data/kor 1.0.0 · MIT · https://www.npmjs.com/package/@tesseract.js-data/kor/v/1.0.0
+ag-psd 34.2.8 · MIT · https://www.npmjs.com/package/ag-psd/v/34.2.8
+clipper-lib 6.4.2 · BSL · https://www.npmjs.com/package/clipper-lib/v/6.4.2
+culori 4.0.2 · MIT · https://www.npmjs.com/package/culori/v/4.0.2
+gifenc 1.0.3 · MIT · https://www.npmjs.com/package/gifenc/v/1.0.3
+jszip 3.10.1 · (MIT OR GPL-3.0-or-later) · https://www.npmjs.com/package/jszip/v/3.10.1
+libheif-js 1.23.7 · LGPL-3.0 · https://www.npmjs.com/package/libheif-js/v/1.23.7
+lucide 1.94.0 · ISC · https://www.npmjs.com/package/lucide/v/1.94.0
+marked 12.0.2 · MIT · https://www.npmjs.com/package/marked/v/12.0.2
+opentype.js 1.3.4 · MIT · https://www.npmjs.com/package/opentype.js/v/1.3.4
+pako 2.1.0 · (MIT AND Zlib) · https://www.npmjs.com/package/pako/v/2.1.0
+papaparse 5.7.2 · MIT · https://www.npmjs.com/package/papaparse/v/5.7.2
+pdf-lib 1.17.1 · MIT · https://www.npmjs.com/package/pdf-lib/v/1.17.1
+pdfjs-dist 3.11.174 · Apache-2.0 · https://www.npmjs.com/package/pdfjs-dist/v/3.11.174
+tesseract.js 5.1.1 · Apache-2.0 · https://www.npmjs.com/package/tesseract.js/v/5.1.1
+tesseract.js-core 5.1.1 · Apache-2.0 · https://www.npmjs.com/package/tesseract.js-core/v/5.1.1
+utif 3.1.0 · MIT · https://www.npmjs.com/package/utif/v/3.1.0
+wawoff2 2.0.1 · MIT · https://www.npmjs.com/package/wawoff2/v/2.0.1
+xlsx 0.18.5 · Apache-2.0 · https://www.npmjs.com/package/xlsx/v/0.18.5
+FFmpeg WebAssembly (@ffmpeg/core, unmodified) · https://github.com/ffmpegwasm/ffmpeg.wasm/tree/v0.12.10 · https://github.com/ffmpegwasm/ffmpeg.wasm/tree/main/build · https://ffmpeg.org/download.html

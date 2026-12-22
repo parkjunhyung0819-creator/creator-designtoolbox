@@ -1,0 +1,11 @@
+SAMPLE 1 1158080
+SAMPLE 2 410074
+SAMPLE 3 1129925
+SAMPLE 4 77914
+SAMPLE 5 873189
+IndexedDB write/read/clear
+EXPORT 예상 견적서.pdf
+EXPORT 설치와 철수.pdf
+EXPORT 물품_좌표.csv
+['variants, polygon and support', 2, 43243520, 740]
+PASS

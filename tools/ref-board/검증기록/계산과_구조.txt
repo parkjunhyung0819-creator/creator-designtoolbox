@@ -1,0 +1,3 @@
+36 boards [True, [[36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True], [36, 3, True]], True]
+PDF page mm [[162.56, 91.44], [162.56, 91.44], [162.56, 91.44]]
+PASS

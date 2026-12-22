@@ -1,0 +1,22 @@
+외부 모듈 안내
+
+이 폴더에는 로컬 실행을 위한 외부 코드와 글꼴이 포함되어 있습니다.
+원본 배포 패키지의 이름, 버전 및 고지문은 licenses 폴더를 참고하세요.
+
+@ffmpeg/core 0.12.10
+FFmpeg WebAssembly single-thread core. The upstream JS and WASM are bundled for offline use.
+FFmpeg is a separate conversion worker. Source, build scripts and third-party codec references
+are available from the upstream project and the versioned npm package.
+https://github.com/ffmpegwasm/ffmpeg.wasm
+https://www.npmjs.com/package/@ffmpeg/core/v/0.12.10
+https://ffmpeg.org/
+
+Local packaging changes
+• Tesseract.js 5.1.1 loads the embedded Korean and English language files.
+  The web worker selects each preloaded language by code when initializing the OCR engine.
+• @jsquash/avif uses the local script URL and embedded wasmBinary in a classic browser script.
+• Wawoff2 initializes its compression and decompression modules in the browser.
+• Libheif and other media codecs retain their respective upstream notices.
+• Local copy of Noto Sans KR from Fontsource, with woff2 resources embedded into CSS.
+
+이 프로그램을 다른 사람에게 배포하기 전에는 각 모듈과 폰트의 재배포 조건을 별도로 확인하세요.

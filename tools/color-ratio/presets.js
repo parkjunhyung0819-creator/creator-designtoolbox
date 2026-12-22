@@ -1,0 +1,28 @@
+const prefs6 = () => ({
+  method: "K-means",
+  space: "OKLAB",
+  count: 6,
+  merge: 3,
+  min: 0.3,
+  composite: false,
+  bg: "#ffffff",
+  ignore: false,
+  omit: "#ffffff",
+  tolerance: 15,
+  roi: null,
+  all: false,
+  cap: "원본",
+});
+const graphs6 = [
+  "점유율",
+  "원형",
+  "색상환",
+  "RGB 히스토그램",
+  "명도",
+  "채도",
+  "색상각",
+  "명도·채도",
+  "3D RGB",
+  "컬러 바코드",
+  "시간별 명도",
+];

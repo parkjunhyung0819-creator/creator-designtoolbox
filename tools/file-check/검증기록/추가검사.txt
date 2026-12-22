@@ -1,0 +1,6 @@
+SAMPLE 1 214282
+IndexedDB write/read/clear
+EXPORT 검사기록.zip
+EXPORT 전달용_복사본.zip
+['excluded reference', True]
+PASS

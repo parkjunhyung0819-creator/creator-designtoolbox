@@ -1,0 +1,7 @@
+SAMPLE 1 1294313
+IndexedDB write/read/clear
+EXPORT 보드.jpg
+EXPORT 출처.csv
+EXPORT 팔레트.json
+['variants / 100 images / pages', 6, 100, 8]
+PASS

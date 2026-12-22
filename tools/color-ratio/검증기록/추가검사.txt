@@ -1,0 +1,10 @@
+SAMPLE 1 413372
+IndexedDB write/read/clear
+EXPORT 컬러칩.png
+EXPORT palette.svg
+EXPORT palette.css
+EXPORT 색상 점유율.pdf
+EXPORT color.csv
+EXPORT color.json
+['graphs / series', 11, 3]
+PASS

@@ -1,0 +1,15 @@
+
+self.onmessage=async e=>{
+ let last=[],{wasm,inputs,args,multi,out}=e.data;
+ try{
+ let core=await createFFmpegCore({wasmBinary:wasm});
+ core.setLogger(({message})=>{last.push(message);if(last.length>12)last.shift()});
+ core.setProgress(({progress})=>self.postMessage({progress}));
+ for(let f of inputs)core.FS.writeFile(f.name,f.bytes);
+ let code=core.exec(...args);if(code!==0)throw Error(last.slice(-5).join(' '));
+ let files=multi?core.FS.readdir('/').filter(n=>/^frame\d+\.png$/i.test(n)).sort():[out];
+ if(!files.length)throw Error('출력 프레임이 없어요.');
+ let arr=files.map(name=>({name,data:core.FS.readFile(name)}));self.postMessage({arr},arr.map(f=>f.data.buffer))
+ }catch(err){self.postMessage({error:err.message||last.join(' ')})}
+}
+

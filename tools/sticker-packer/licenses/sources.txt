@@ -1,0 +1,5 @@
+@fontsource-variable/noto-sans-kr 5.3.2 · OFL-1.1 · https://www.npmjs.com/package/@fontsource-variable/noto-sans-kr/v/5.3.2
+clipper-lib 6.4.2 · BSL · https://www.npmjs.com/package/clipper-lib/v/6.4.2
+jszip 3.10.1 · (MIT OR GPL-3.0-or-later) · https://www.npmjs.com/package/jszip/v/3.10.1
+lucide 1.94.0 · ISC · https://www.npmjs.com/package/lucide/v/1.94.0
+pdf-lib 1.17.1 · MIT · https://www.npmjs.com/package/pdf-lib/v/1.17.1

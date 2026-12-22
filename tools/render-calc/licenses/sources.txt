@@ -1,0 +1,2 @@
+@fontsource-variable/noto-sans-kr 5.3.2 · OFL-1.1 · https://www.npmjs.com/package/@fontsource-variable/noto-sans-kr/v/5.3.2
+lucide 1.94.0 · ISC · https://www.npmjs.com/package/lucide/v/1.94.0
